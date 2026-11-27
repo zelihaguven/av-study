@@ -43,7 +43,8 @@ The other failures are sun glare and overexposure. These errors last for seconds
 
 **Side finding:** while reading the code I found an inconsistency in AutoSpeed. The model already passes its class
 scores through a sigmoid, and the C++ post-processing applies another one. As a result, the threshold written as 0.6
-actually behaves like 0.405 in probability. I plan to look into this further and ask the project team.
+actually behaves like 0.405 in probability. I reported it to the project team as an issue:
+[vision_pilot#485](https://github.com/autowarefoundation/vision_pilot/issues/485).
 
 ## 2. The closed loop: what is the filter for?
 

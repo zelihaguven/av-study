@@ -28,7 +28,8 @@ geçerli olduğunu kontrol et.
    `modules/models/src/auto_speed.cpp:139` ikinci kez sigmoid uyguluyor; `conf_thres = 0.6` aslında 0,405.
    - [x] `auto_speed` Python kodu: çift sigmoid orada da var; eğitim/doğrulama çıktıyı olasılık olarak kullanıyor
    - [x] Etkiyi ölç: CIPO kareleri 109 → 25 (challenge), kaybolanlar gerçek uzak araçlar (etiket yok, kesinlik ölçülmedi)
-   - [x] Issue taslağı: `docs/contributions/autospeed-double-sigmoid.md`. Gönderme kararı kullanıcıda; kontrol listesi taslakta.
+   - [x] Issue taslağı: `docs/contributions/autospeed-double-sigmoid.md`
+   - [x] Gönderildi: [autowarefoundation/vision_pilot#485](https://github.com/autowarefoundation/vision_pilot/issues/485) (27 Kas 2026)
 2. **Kontrol periyodu tutarsızlığı.** `modules/safety_guardian/planning/include/planning/config.hpp`: yorum "50Hz",
    değer `dt = 0.05` (20 Hz). Füzyon ise `dt = 0.10` (10 Hz) varsayıyor ve `update()` dt'siz çağrılıyor
    (`inference.cpp:207`).

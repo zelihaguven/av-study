@@ -90,7 +90,7 @@ farklı bir kamera, o yüzden kendi `H`'sini kurdum (`udacity_calibration()`):
   doğrulama ise çıktıyı doğrudan olasılık olarak kullanıyor (`auto_speed_util.py:124`). Etki ölçümü
   (`src/autospeed_threshold.py`): p ≥ 0,6'ya geçmek kutuları %22–25, CIPO karelerini challenge'da 109'dan 25'e
   düşürüyor ve kaybolan CIPO'lar 40–70 m'deki gerçek araçlar. Yani düşük etkin eşik şu an işe yarıyor; öneri
-  davranışı değil anlamı düzeltmek (sigmoid'i kaldır, eşiği açıkça ~0,4 yap).
+  davranışı değil anlamı düzeltmek (sigmoid'i kaldır, eşiği açıkça ~0,4 yap). Gönderildi: [vision_pilot#485](https://github.com/autowarefoundation/vision_pilot/issues/485).
 
 Ayrıca kodda yorum ile değerin uyuşmadığı küçük yerler (hata değil, ama okuyanı yanıltıyor):
 - `auto_speed.hpp:35-36` "letterbox, pad 114" diyor; ön işlemede letterbox yok.

@@ -1,6 +1,6 @@
 # Issue taslağı: AutoSpeed sınıf skorlarına sigmoid iki kez uygulanıyor
 
-**Durum:** Taslak. GitHub'a gönderilmedi; göndermek kullanıcının kararı.
+**Durum:** Gönderildi, 27 Kas 2026: [autowarefoundation/vision_pilot#485](https://github.com/autowarefoundation/vision_pilot/issues/485). (Repo `vision_pilot` olarak yeniden adlandırılmış.)
 **Önerilen hedef:** `autowarefoundation/autoware.privately-owned-vehicles` (VisionPilot, dağıtılan C++ yolu).
 Aynı kalıp `autowarefoundation/auto_speed` reposunun Python inference kodunda da var; issue'da ona da referans veriliyor.
 İsterseniz ikinci bir kısa issue olarak oraya da açılabilir.

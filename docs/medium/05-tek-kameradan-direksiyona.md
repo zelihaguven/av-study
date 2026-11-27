@@ -45,7 +45,8 @@ izliyor. Diğer başarısızlıklar güneş parlaması ve aşırı pozlama. Bu h
 
 **Yan bulgu:** Kodu okurken AutoSpeed'de bir tutarsızlık buldum. Model sınıf olasılıklarını zaten sigmoid'den
 geçirip veriyor, C++ son işleme ise bir sigmoid daha uyguluyor. Bu yüzden 0,6 olarak yazılmış eşik aslında
-olasılıkta 0,405 gibi çalışıyor. Bunu ayrıca inceleyip proje ekibine sormayı planlıyorum.
+olasılıkta 0,405 gibi çalışıyor. Bunu proje ekibine bir issue olarak bildirdim:
+[vision_pilot#485](https://github.com/autowarefoundation/vision_pilot/issues/485).
 
 ## 2. Kapalı çevrim: filtre ne işe yarıyor?
 
