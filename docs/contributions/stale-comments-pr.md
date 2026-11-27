@@ -2,7 +2,7 @@
 
 **Durum:** Taslak, gönderilmedi. **Hedef:** `autowarefoundation/autoware.privately-owned-vehicles`.
 **Tür:** Yalnız yorum değişikliği; davranış değişmez. "Good first PR" boyutunda.
-Satırlar `65375ec2cf`'e göre (19 Kas 2026'da `main` ile aynı).
+Satırlar 27 Kas 2026'daki `main`'e (`768d3d8d`) göre yeniden doğrulandı; patch bu sürüme temiz uygulanıyor.
 
 ## Değişiklikler
 

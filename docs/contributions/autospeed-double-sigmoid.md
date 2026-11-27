@@ -41,7 +41,7 @@ help with distant CIPOs). I am proposing to make the threshold mean what it says
 
 ### Evidence
 
-Versions: `autoware.privately-owned-vehicles` @ `65375ec2cf` (also checked on `main` as of 2026-11-19),
+Versions: `autoware.privately-owned-vehicles` @ `768d3d8d` (`main` as of 2026-11-27; first found on `65375ec2cf`),
 `auto_speed` @ `b62e55b93b`.
 
 1. **The model outputs probabilities.**
@@ -53,8 +53,8 @@ Versions: `autoware.privately-owned-vehicles` @ `65375ec2cf` (also checked on `m
    (`non_max_suppression`, `confidence_threshold=0.001`) thresholds `outputs[:, 4:]` directly; called from
    `auto_speed_trainer.py:495`. The INT8 QDQ evaluation (`exports/quantization/auto_speed_qdq.py:227`) does the same.
 3. **Inference applies sigmoid again.**
-   - VisionPilot C++: `VisionPilot/modules/models/src/auto_speed.cpp:139`
-     `const float prob = 1.f / (1.f + std::exp(-data[(4 + c) * N + n]));`, compared at `:147` with `conf_thres`
+   - VisionPilot C++: `VisionPilot/modules/models/src/auto_speed.cpp:138`
+     `const float prob = 1.f / (1.f + std::exp(-data[(4 + c) * N + n]));`, compared at `:146` with `conf_thres`
      (default 0.6, `include/models/auto_speed.hpp:57`; the comment at `:54` calls it a "sigmoid class probability threshold").
    - `auto_speed/Models/inference/auto_speed_infer.py:69`: `torch.max(class_probs.sigmoid(), dim=1)`, `conf_thres=0.6`.
    - `auto_speed/Models/visualizations/video_visualization.py:69`: `1 / (1 + np.exp(-class_probs))`, `conf_thres=0.6`.
@@ -81,7 +81,7 @@ would reduce CIPO recall on these clips. I did not have labels, so I could not m
 ### Suggested fix
 
 Option A (keeps current behaviour, fixes semantics; my suggestion):
-- Remove the extra sigmoid in `auto_speed.cpp:139` (use the probability directly).
+- Remove the extra sigmoid in `auto_speed.cpp:138` (use the probability directly).
 - Set the default `conf_thres` to `0.4` (≈ the current effective value 0.405) and update the comment.
 - Apply the same change to `auto_speed_infer.py:69` and `video_visualization.py:69` in `auto_speed`.
 

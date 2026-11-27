@@ -2,7 +2,8 @@
 
 VisionPilot (`autowarefoundation/autoware.privately-owned-vehicles`) için hazırlanan issue/PR taslakları.
 **Hiçbiri gönderilmedi.** Bu oturumun upstream repoya yazma yetkisi yok; gönderim adımları ve kopyala-yapıştır hazır
-metinler: [`SUBMIT.md`](SUBMIT.md). Yorum düzeltmeleri hazır patch olarak: [`stale-comments.patch`](stale-comments.patch).
+metinler: [`SUBMIT.md`](SUBMIT.md). Yorum düzeltmeleri hazır patch olarak: [`stale-comments.patch`](stale-comments.patch). AutoSpeed issue'su tek komutla:
+`bash docs/contributions/submit_autospeed_issue.sh` (kendi bilgisayarında, `gh` girişiyle).
 
 | Taslak | Tür | Güven | Özet |
 |---|---|---|---|
